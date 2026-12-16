@@ -1,0 +1,24 @@
+# Swift / Xcode 构建产物
+.build/
+.swiftpm/
+*.xcodeproj/
+*.xcworkspace/
+DerivedData/
+dist/
+
+# macOS 系统文件
+.DS_Store
+._*
+*.swp
+*~
+
+# 运行期缓存与本地敏感配置（防止 API Key 误提交）
+.opendive/
+*.sock
+*.log
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.env
+.env.*
+secrets.json
